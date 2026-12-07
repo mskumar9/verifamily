@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+*.traineddata
+*.log
+tsconfig.tsbuildinfo
+.DS_Store
+Thumbs.db
